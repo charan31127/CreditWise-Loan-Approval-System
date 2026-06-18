@@ -130,7 +130,6 @@ credit_score = st.slider(
     value=700,
     step=1
 )
-
 if st.button("Predict Loan Approval"):
     with st.spinner("Analyzing application..."):
         data = {
